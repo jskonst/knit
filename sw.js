@@ -1,5 +1,5 @@
-const CACHE = "vykroyki-1797611833448";
-const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./assets/index-DTVnl-nS.css","./assets/index-CCAcGEwk.js"];
+const CACHE = "vykroyki-1797612736767";
+const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./assets/index-DTVnl-nS.css","./assets/index-DSEd1ISb.js"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.filter((file) => file !== "./sw.js"))));
   self.skipWaiting();
@@ -14,15 +14,16 @@ self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
   event.respondWith(
-    caches.match(request).then((hit) => {
-      if (hit) return hit;
-      return fetch(request)
-        .then((response) => {
+    fetch(request)
+      .then((response) => {
+        if (response.ok) {
           const copy = response.clone();
           caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
-          return response;
-        })
-        .catch(() => caches.match("./index.html").then((page) => page || caches.match("./")));
-    }),
+        }
+        return response;
+      })
+      .catch(() =>
+        caches.match(request).then((hit) => hit || caches.match("./index.html").then((page) => page || caches.match("./"))),
+      ),
   );
 });
