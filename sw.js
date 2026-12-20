@@ -1,5 +1,5 @@
-const CACHE = "vykroyki-1797753069959";
-const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./assets/index-DTVnl-nS.css","./assets/index-CONmVBtZ.js"];
+const CACHE = "vykroyki-1797753623902";
+const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./assets/index-DcQk2x_R.css","./assets/index-DRf5uGZb.js"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.filter((file) => file !== "./sw.js"))));
   self.skipWaiting();
