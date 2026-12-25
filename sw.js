@@ -1,7 +1,7 @@
 const SCOPE = self.registration.scope;
 const PREFIX = "knit-designer:" + new URL(SCOPE).pathname + ":";
-const CACHE = PREFIX + "bae3a37da2556e266553";
-const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./punchcard.html","./jacquard.html","./assets/designer-JN1PJ8R4.css","./assets/jacquard-B6ROx4fQ.css","./assets/punchcard-BZzIJNxM.css","./assets/designer-BjIY_RQU.js","./assets/jacquard-iVW_9tpv.js","./assets/punchcard-DEJohbfE.js","./assets/punchcard-DRlbNbrx.js","./assets/pattern-S_1SgLJd.js"];
+const CACHE = PREFIX + "869b3eef5fed0a5b2bf7";
+const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./punchcard.html","./jacquard.html","./assets/designer-JN1PJ8R4.css","./assets/jacquard-B6ROx4fQ.css","./assets/guide-BF0_cH77.css","./assets/punchcard-BZzIJNxM.css","./assets/designer-C2LKzvu2.js","./assets/jacquard-Cut5pxKV.js","./assets/punchcard-DEJohbfE.js","./assets/punchcard-DRlbNbrx.js","./assets/pattern-S_1SgLJd.js"];
 const KNOWN = new Map(FILES.map(file => {
   const url = new URL(file, SCOPE);
   return [url.pathname, url.href];
