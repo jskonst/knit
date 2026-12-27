@@ -1,7 +1,7 @@
 const SCOPE = self.registration.scope;
 const PREFIX = "knit-designer:" + new URL(SCOPE).pathname + ":";
-const CACHE = PREFIX + "9c8ce363e2d329698e3e";
-const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./punchcard.html","./jacquard.html","./assets/designer-732k67ei.css","./assets/jacquard-B6ROx4fQ.css","./assets/guide-BF0_cH77.css","./assets/punchcard-DLfm-B7I.css","./assets/designer-CYsqOwxO.js","./assets/jacquard-BbC61PDD.js","./assets/punchcard-gkvI9g2y.js","./assets/punchcard-CWBUQwS0.js","./assets/pattern-B1C2NfLp.js"];
+const CACHE = PREFIX + "d802f86f67c2a32c322f";
+const FILES = ["./","./index.html","./icon.svg","./manifest.webmanifest","./punchcard.html","./jacquard.html","./assets/designer-732k67ei.css","./assets/jacquard-B6ROx4fQ.css","./assets/guide-BF0_cH77.css","./assets/punchcard-Dxd0hzDA.css","./assets/designer-Dr4FRdnB.js","./assets/jacquard-CnqN9whS.js","./assets/punchcard-D2BdU1U-.js","./assets/punchcard-BVpcO7Lu.js","./assets/pattern-C1UrxL2F.js"];
 const KNOWN = new Map(FILES.map(file => {
   const url = new URL(file, SCOPE);
   return [url.pathname, url.href];
